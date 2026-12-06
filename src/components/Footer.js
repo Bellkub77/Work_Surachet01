@@ -1,7 +1,10 @@
 export default function Footer({ owner }) {
   return (
-    <footer className="bg-stone-800 p-6 text-center text-sm text-amber-50">
-      © Brew Corner · {owner}
+    <footer
+      id="contact"
+      className="bg-brand-900 py-6 text-center text-sm text-brand-100"
+    >
+      © 2026 ชายขายน้ำ · {owner}
     </footer>
   );
 }
