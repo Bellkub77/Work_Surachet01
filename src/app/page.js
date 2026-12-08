@@ -70,7 +70,7 @@ export default function Home() {
           ชายขายน้ำ เริ่มต้นวันดี ๆ
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-lg text-stone-600">
-          ชายขายน้ำ ร้านกาแฟสมมติสำหรับฝึกทำเว็บ
+          ชายขายน้ำ 
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Button>ดูเมนู</Button>
