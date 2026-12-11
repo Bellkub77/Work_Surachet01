@@ -24,10 +24,10 @@ export default function Home() {
       {/* Hero */}
       <header className="mx-auto max-w-5xl px-4 py-16 text-center sm:py-24">
         <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">
-          ชายขายน้ำ เริ่มต้นวันดี ๆ
+          ชายขายน้ำ
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-lg text-stone-600">
-          ชายขายน้ำ 
+          นี่คือร้านขายน้ำชายที่ทำมาเพื่อสนองตันหาของผู้ใช้ที่อยากได้ร้านขายน้ำชาย 
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Button>ดูเมนู</Button>
