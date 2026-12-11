@@ -3,13 +3,29 @@
 import { useState } from "react";
 
 export default function QuantityPicker() {
-  // TODO C2-1: สร้าง state ชื่อ qty ค่าเริ่มต้น 0 (และ setQty)
+  const [qty, setQty] = useState(0);
 
   return (
     <div className="mt-3 flex items-center gap-3">
-      {/* TODO C2-2: ปุ่ม − : กดแล้วลด qty ทีละ 1 แต่ต้องไม่ต่ำกว่า 0 */}
-      <span className="w-6 text-center font-medium">{/* TODO C2-3: แสดง qty */}</span>
-      {/* TODO C2-4: ปุ่ม + : กดแล้วเพิ่ม qty ทีละ 1 */}
+      <button
+        type="button"
+        aria-label="ลดจำนวน"
+        onClick={() => setQty((currentQty) => Math.max(0, currentQty - 1))}
+        className="h-8 w-8 rounded-full border border-brand-600 text-brand-600 transition-colors hover:bg-brand-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
+      >
+        −
+      </button>
+      <span className="w-6 text-center font-medium" aria-live="polite">
+        {qty}
+      </span>
+      <button
+        type="button"
+        aria-label="เพิ่มจำนวน"
+        onClick={() => setQty((currentQty) => currentQty + 1)}
+        className="h-8 w-8 rounded-full border border-brand-600 text-brand-600 transition-colors hover:bg-brand-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
+      >
+        +
+      </button>
     </div>
   );
 }
