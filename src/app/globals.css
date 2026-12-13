@@ -24,3 +24,11 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@theme {
+--color-brand-50: #faf6f1;
+--color-brand-100: #f1e6d8;
+--color-brand-600: #ed6d24;
+--color-brand-700: #6f4222;
+--color-brand-900: #3b2414;
+}
