@@ -27,9 +27,9 @@ body {
 
 /* สีประจ ําร้าน Brew Corner */
 @theme {
---color-brand-50: #faf6f1;
---color-brand-100: #f1e6d8;
---color-brand-600: #000000;
---color-brand-700: #6f4222;
---color-brand-900: #9BC2B2;
+--color-brand-50: #f0f7fa;
+--color-brand-100: #d8edf1;
+--color-brand-600: #087e8b;
+--color-brand-700: #075e68;
+--color-brand-900: #17324d;
 }
